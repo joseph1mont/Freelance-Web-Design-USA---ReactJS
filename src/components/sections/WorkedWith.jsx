@@ -1,5 +1,3 @@
-// import React from "react";
-
 import { styled } from "styled-components";
 import workedWith from "../data/workedWith.json";
 
@@ -20,7 +18,14 @@ import "swiper/css/scrollbar";
 
 const CompanyLogo = styled.img`
   margin-top: 2rem;
-  min-height: 80px;
+  width: auto;
+  max-width: 240px;
+  height: 115px;
+
+  @media screen and (max-width: 768px) {
+    max-width: 60vw;
+    height: 70px;
+  }
 `;
 
 export default function WorkedWith() {
@@ -29,29 +34,17 @@ export default function WorkedWith() {
       <Section
         id="WorkedWith"
         style={{ color: "#121212", backgroundColor: "#ffffff" }}
-        title="We Worked With"
+        title="Worked With"
       >
         <Container>
           <Swiper
-            slidesPerView={4}
+            slidesPerView={2}
             breakpoints={{
               0: {
+                slidesPerView: 1,
+              },
+              769: {
                 slidesPerView: 2,
-              },
-              639: {
-                slidesPerView: 3,
-              },
-              865: {
-                slidesPerView: 4,
-              },
-              1000: {
-                slidesPerView: 5,
-              },
-              1500: {
-                slidesPerView: 6,
-              },
-              1700: {
-                slidesPerView: 7,
               },
             }}
             spaceBetween={0}
@@ -73,7 +66,6 @@ export default function WorkedWith() {
                   className="workWithLogo"
                   src={item.logo}
                   alt={item.company}
-                  width="50"
                 />
               </SwiperSlide>
             ))}

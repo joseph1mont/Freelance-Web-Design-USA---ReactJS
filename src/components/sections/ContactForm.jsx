@@ -82,7 +82,8 @@ const ContactForm = () => {
       title="Contact Us"
       style={{
         color: "#ffffff",
-        background: "linear-gradient(#180d27, #0c0219)",
+        // background: "linear-gradient(#180d27, #0c0219)",
+        background: "#2b5ea6",
       }}
     >
       <ContactDescription>

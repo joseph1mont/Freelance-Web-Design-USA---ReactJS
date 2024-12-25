@@ -8,14 +8,15 @@
   line-height: 1.5;
   font-weight: 400;
   color: rgba(255, 255, 255, 0.87);
-  background-color: #121212;
+  /* background-color: #121212; */
+  background-color: #2b5ea6;
   width: 100%;
   margin: 0 auto;
   text-align: left;
 }
 header {
   position: relative;
-  z-index: 20000;
+  /* z-index: 20000; */
 }
 body {
   margin: 0;
@@ -120,6 +121,7 @@ a:hover {
 .swiper-button-prev,
 .swiper-button-next {
   color: #12121233;
+  margin-bottom: 2rem !important;
 }
 
 .swiper-slide {

@@ -1,4 +1,4 @@
-// components/Aboutq.js
+// components/About.js
 import About from "../components/sections/About";
 
 const AboutUS = () => {

@@ -54,5 +54,6 @@
     "id": "16",
     "logo": "/logos/wow-express-trinity_logo.png",
     "company": "Wow Express Trinity"
-  }
+  },
+  { "id": "17", "logo": "/logos/ADEA-logo.png", "company": "ADEA" }
 ]

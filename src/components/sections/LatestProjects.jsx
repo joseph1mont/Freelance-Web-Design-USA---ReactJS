@@ -6,14 +6,10 @@ import Container from "../Container";
 
 import gifImage from "/images/vin-searching.gif";
 
-// const ProjectsWrapper = styled.section`
-//   background-color: white;
-// `;
-
 const ProjectWrapper = styled.div`
   display: flex;
   color: #121212;
-  margin: 0 0 6rem 0;
+  margin: 0 0 15rem 0;
 
   @media screen and (max-width: 768px) {
     display: block;
@@ -32,6 +28,13 @@ const Heading3 = styled.h3`
     font-size: 1.1rem;
     margin-bottom: 1rem;
   }
+`;
+
+const OtherUrls = styled.a`
+  color: #33333366;
+  text-decoration: underline;
+  display: block;
+  padding: 1rem 0 1rem 0;
 `;
 
 const ScreenShotWrapper = styled.div`
@@ -71,12 +74,6 @@ const Button = styled.button`
   text-transform: uppercase;
 `;
 
-// const HR = styled.hr`
-//   @media screen and (max-width: 768px) {
-//     display: none;
-//   }
-// `;
-
 const MyProjects = () => {
   return (
     <>
@@ -92,12 +89,43 @@ const MyProjects = () => {
               key={item.id}
               style={item.id % 2 ? { flexDirection: "row-reverse" } : {}}
             >
-              <ScreenShotWrapper>
-                <img src={item.animation ? gifImage : item.image} alt="" />
+              <ScreenShotWrapper style={{ position: "relative" }}>
+                <img
+                  src={item.animation ? gifImage : item.image}
+                  alt={item.company}
+                />
+                {item.moreImages
+                  ? item.moreImages.map((i) => (
+                      <img
+                        key={i.url}
+                        src={i.url}
+                        style={{
+                          position: "absolute",
+                          width: "100px",
+                          top: i.top,
+                          left: i.left,
+                        }}
+                      />
+                    ))
+                  : ""}
               </ScreenShotWrapper>
               <ProjectDecriptionWrapper>
                 <Heading3>{item.company}</Heading3>
                 <p>{item.Description}</p>
+                <OtherUrls
+                  href={
+                    item.otherUrl && item.otherUrl.length > 0
+                      ? item.otherUrl[0].link
+                      : "#"
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {item.otherUrl && item.otherUrl.length > 0
+                    ? item.otherUrl[0].name
+                    : ""}
+                </OtherUrls>
+
                 <ToolsWapper>
                   <Heading3>Technology Stack:</Heading3>
                   <span>

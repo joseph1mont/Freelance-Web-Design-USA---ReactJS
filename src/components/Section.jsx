@@ -5,12 +5,16 @@ const Title = styled.h2`
   text-align: center;
 `;
 
+const WhiteSpace = styled.section`
+  padding: 20vh 0;
+`;
+
 const Section = ({ title, children, ...props }) => {
   return (
-    <section {...props}>
+    <WhiteSpace {...props}>
       <Title>{title}</Title>
       {children}
-    </section>
+    </WhiteSpace>
   );
 };
 

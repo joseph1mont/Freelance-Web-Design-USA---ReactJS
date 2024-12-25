@@ -27,7 +27,8 @@ const BarFill = styled.div`
     position: absolute;
     top: -4px;
     // background-color: #00a1a7;
-    background: linear-gradient(#341a89, #3a1967);
+    // background: linear-gradient(#341a89, #3a1967);
+    background: #2b5ea6;
     opacity: 1;
     padding: 0;
     height: 10px;

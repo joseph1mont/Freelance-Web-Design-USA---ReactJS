@@ -2,6 +2,8 @@
 // import { styled } from "styled-components";
 import Metadata from "../components/Metadata";
 import Hero from "../components/sections/hero";
+import Screenshots from "../components/sections/Screenshots";
+
 // import LogosSection from "../components/LogosSection";
 import About from "./About";
 import WorkedWith from "../components/sections/WorkedWith";
@@ -15,7 +17,10 @@ const Introduction = () => {
     <>
       <div className="page-body">
         <Hero />
+        <Screenshots />
+
         {/* <LogosSection /> */}
+
         <Tools />
         <About />
         <WorkedWith />

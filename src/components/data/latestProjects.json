@@ -1,18 +1,78 @@
 [
   {
     "id": 1,
+    "image": "/images/FwdUSA_Soccer.jpg",
+    "url": "https://familykickoff.com/",
+    "company": "Family Kick Off Application",
+    "Period": "5/2024 – 5/2024",
+    "Position": "Fullsatack Developer",
+    "Description": "Experience soccer excitement with Family Kick Off! Our platform enables friends and families to effortlessly organize soccer games, accommodating more than one simultaneous matches. Registered players receive notifications detailing game locations, dates, and team selections, ensuring they're ready to hit the field.",
+    "Tools": [
+      "Custom Wordpress Theme",
+      "Custom Wordpress Plugin",
+      "Webpack",
+      "Ajax",
+      "SQL",
+      "JSON",
+      "ACF"
+    ]
+  },
+  {
+    "id": 2,
+    "image": "/images/FwdUSA_Adea.jpg",
+    "url": "https://adea.org/GoDental",
+    "company": "AMERICAN DENTAL EDUCATION ASSOCIATION",
+    "Period": "4/2024 – PRESENT",
+    "Position": "Sitefinity Front End Developer",
+    "Description": "Join ADEA client's dynamic team and help them continue delivering outstanding results! I play a crucial role in designing, developing, and maintaining high-quality websites and web applications using the Sitefinity CMS platform. I work to ensure that web projects are not only visually appealing but also function seamlessly and provide an exceptional user experience.",
+    "Tools": [
+      "Sitefinity",
+      "ASP.NET",
+      "C#",
+      "Javascript",
+      "HTML",
+      "CSS",
+      "SEO",
+      "Responsive Design",
+      "Ektron"
+    ]
+  },
+
+  {
+    "id": 3,
+    "image": "/images/illuminatedextractors.jpg",
+    "url": "https://illuminatedextractors.com/",
+    "company": "Illuminated Extractors",
+    "Period": "3/2024 – PRESENT",
+    "Position": "Wordpress Developer",
+    "Description": "As a part-time sole developer, I concentrated on redesigning the WooCommerce platform and implementing custom Gravity Forms templates for automation purposes.",
+    "Tools": ["Wordpress", "WooCommerce", "Elementor", "Gravity forms"]
+  },
+  {
+    "id": 4,
+    "image": "/images/VettedBetter.jpg",
+    "url": "https://vettedbetter.com",
+    "company": "VettedBetter",
+    "Period": "3/2024 – PRESENT",
+    "Position": "Wordpress Developer",
+    "Description": "As the sole part-time developer, I concentrated on redesigning pages, ensuring headings were optimized, and making them responsive using Elementor.",
+    "Tools": ["Wordpress", "Elementor"]
+  },
+
+  {
+    "id": 5,
     "image": "/images/freelance-web-design-usa.jpeg",
     "url": "https://freelancewebdesignusa.com/",
     "company": "Freelance Web Design USA",
     "Period": "2/2011 – PRESENT",
     "Position": "Full-Stack Developer",
     "Description": "Exciting update! Our new React website is under construction. Take a sneak peek at the latest developments. Stay tuned for the official launch!",
-    "Tools": ["React", "Vite", "Hooks", "Styled-Components"]
+    "Tools": ["React", "Vite", "Hooks", "Styled-Components", "JSON-LD"]
   },
   {
-    "id": 2,
+    "id": 6,
     "image": "/images/vin-searching.gif",
-    "url": "https://processing.yourvinreport.com/processing-t30s.html",
+    "url": "https://vaskenhabib.com/empirepixel/processing/processing-t30s.html",
     "animation": "true",
     "company": "Empire Pixel",
     "Period": "6/2019 – 1/2020",
@@ -20,19 +80,41 @@
     "Description": "Revolutionize Vin record searches with dual form animations, blending efficiency and aesthetics. Seamlessly scan and process records using Vin numbers with visually engaging interfaces. This project elevates user experience through innovative search and scanning animations.",
     "Tools": ["React", "Javascript", "Jquery"]
   },
-
   {
-    "id": 3,
+    "id": 7,
     "image": "/images/freelance-web-design_clic1.jpeg",
+    "moreImages": [
+      {
+        "url": "/images/clic1.png",
+        "top": "50%",
+        "left": "80%"
+      },
+      {
+        "url": "/images/clic2.png",
+        "top": "-10%",
+        "left": "30px"
+      },
+      {
+        "url": "/images/clic3.png",
+        "top": "-5%",
+        "left": "80%"
+      }
+    ],
     "url": "https://clicarmoires.ca/en/",
     "company": "Clic Armoires",
     "Period": "2/2020 – PRESENT",
     "Position": "Full Stack Developer",
     "Description": "French/English site showcasing innovative technologies for KITCHEN, WARDROBE & LIVING SPACE in Canada. Explore the latest designs and functionalities for a seamless experience.",
-    "Tools": ["Custom Wordpress Theme", "Webpack", "ACF", "En/Fr"]
+    "Tools": [
+      "UX/UI design",
+      "Custom Wordpress Theme",
+      "Webpack",
+      "ACF",
+      "En/Fr"
+    ]
   },
   {
-    "id": 4,
+    "id": 8,
     "image": "/images/freelance-web-design_pct.jpeg",
     "url": "https://pointcomforttravel.com/",
     "company": "Point Comfort Travel",
@@ -41,18 +123,42 @@
     "Description": "Efficiently moved a Sitefinity site with intricate Vue.js trip booking forms, Ajax HTTP requests, and Swagger API to WordPress. Ensured data integrity and maintained seamless functionality, showcasing adept platform transition skills for an enhanced user experience.",
     "Tools": [
       "Custom Wordpress Theme",
+      "ASP.NET",
       "Webpack",
       "Vue",
       "Azure",
       "Swagger API Platform",
       "Zapier",
-      "ACF"
+      "ACF",
+      "Yoast SEO plugin"
     ]
   },
   {
-    "id": 5,
+    "id": 9,
+    "image": "/images/fwdusa_yourvinreport.jpg",
+    "url": "https://vaskenhabib.com/vinreport/",
+    "otherUrl": [
+      {
+        "name": "Custom Gutenberg Plugin",
+        "link": "https://vaskenhabib.com/vinreport/quiz/"
+      }
+    ],
+    "company": "Empire Pixel",
+    "Period": "6/2019 – 1/2020",
+    "Position": "Front-End Developer",
+    "Description": "For a 200% boost in Middle East Vin report sales, including a portal access. Tailored design, local payments, and an English link below ensured broad accessibility and trust.",
+    "Tools": [
+      "Custom Wordpress Theme",
+      "Multiple Choice Custom Wordpress block",
+      "Reactjs",
+      "ACF",
+      "JQuery"
+    ]
+  },
+  {
+    "id": 10,
     "image": "/images/freelance-web-design_madisayartakComp.jpeg",
-    "url": "https://arabic.yourvinreport.com/",
+    "url": "https://vaskenhabib.com/empirepixel/arabic/",
     "company": "Empire Pixel",
     "Period": "6/2019 – 1/2020",
     "Position": "Front-End Developer",
@@ -60,7 +166,7 @@
     "Tools": ["HTML", "Java Script", "JQuery"]
   },
   {
-    "id": 6,
+    "id": 11,
     "image": "/images/freelance-web-design_pcu.jpeg",
     "url": "https://pcu-wordpress.azurewebsites.net/",
     "company": "Point Comfort Underwriters",
@@ -69,16 +175,18 @@
     "Description": "Successfully migrated a Sitefinity site with JavaScript animation, implementing Zapier automation for Instagram posts. Enhanced efficiency, expanded social media reach, and ensured a seamless transition, demonstrating expertise in platform migration and automation for improved online presence.",
     "Tools": [
       "Custom Wordpress Theme",
-      "Webpack",
-      "Vue",
+      "ASP.NET",
+      "VueJS",
       "Azure",
       "Zapier",
-      "ACF"
+      "Webpack",
+      "ACF",
+      "Yoast SEO plugin"
     ]
   },
 
   {
-    "id": 7,
+    "id": 12,
     "image": "/images/freelance-web-design_edessa.jpeg",
     "url": "https://edessalaval.ca/en/",
     "company": "Edessa Laval",
@@ -88,7 +196,7 @@
     "Tools": ["Custom Wordpress Theme", "ACF", "En/Fr"]
   },
   {
-    "id": 8,
+    "id": 13,
     "image": "/images/freelance-web-design_pcy.jpeg",
     "url": "https://pcyou.pointcomfort.com/",
     "company": "Point Comfort You",
@@ -98,7 +206,8 @@
     "Tools": [
       "Custom Wordpress Theme",
       "Webpack",
-      "Vue",
+      "VueJS",
+      "Webpack",
       "Azure",
       "Swagger API Platform",
       "Zapier",

@@ -20,12 +20,25 @@ const Tools = () => {
     <Section
       id="tools"
       style={{ backgroundColor: "#ffffff", color: "#121212" }}
-      title="My Skills"
+      title="Skills"
     >
       <Container>
         <div className="skill-icons">
           <Icons>
             <Icon icon="logos:react" title="React.js" className="icon" />
+            <Icon icon="logos:firebase" title="Firebase" className="icon" />
+            <Icon icon="logos:mysql" title="Mysql" className="icon" />
+
+            <Icon
+              icon="logos:tailwindcss-icon"
+              title="Tailwind CSS"
+              className="icon"
+            />
+            <Icon
+              icon="logos:styled-components"
+              title="Styled Components"
+              className="icon"
+            />
             <Icon
               icon="logos:wordpress-icon"
               title="WordPress"
