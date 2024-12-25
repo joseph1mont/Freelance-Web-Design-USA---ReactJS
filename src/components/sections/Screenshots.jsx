@@ -187,7 +187,7 @@ const Screenshots = () => (
           rel="noopener noreferrer"
         >
           <FaReact className="react-icon" title="React" />
-        </a>{" "}
+        </a>
         <FaExpo className="expo-icon" title="Expo" />
         <a
           href="https://www.apple.com/app-store/"
