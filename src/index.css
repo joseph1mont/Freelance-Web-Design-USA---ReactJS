@@ -7,9 +7,7 @@
   font-family: "Roboto Mono", monospace;
   line-height: 1.5;
   font-weight: 400;
-  color: rgba(255, 255, 255, 0.87);
-  /* background-color: #121212; */
-  background-color: #2b5ea6;
+  color: #121212;
   width: 100%;
   margin: 0 auto;
   text-align: left;
@@ -26,7 +24,7 @@ body {
   min-height: 100vh;
 }
 section {
-  padding: 3rem 0;
+  padding: 1rem 0;
 }
 
 p,
@@ -42,20 +40,18 @@ h3,
 h4,
 h5,
 h6 {
-  /* font-family: "Exo 2", sans-serif; */
-  font-family: "Poppins", sans-serif;
-  /* font-family: "Raleway", sans-serif; */
-  /* font-family: "Roboto", sans-serif; */
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
 
-  letter-spacing: 1.1px;
+  letter-spacing: 1px;
 }
 
 h1 {
-  font-size: 5rem;
+  font-size: 3.5rem;
   line-height: 1.1;
 }
 h2 {
-  font-size: 2.5em;
+  font-size: 2.25em;
   margin: 2rem 0;
 }
 h3 {
@@ -75,7 +71,7 @@ button {
   height: 3rem;
   width: 200px;
   max-width: 100%;
-  color: white;
+  color: #121212;
   text-transform: uppercase;
   margin-top: 2rem;
   animation: pulse-text-size 1.5s infinite;
@@ -95,7 +91,7 @@ ul {
 a {
   text-decoration: none;
   font-weight: 500;
-  color: white;
+  color: #33333366;
   font-size: 18px;
 }
 a:hover {

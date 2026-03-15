@@ -1,8 +1,8 @@
-// components/About.js
-import About from "../components/sections/About";
+// pages/about.jsx
+import AboutSection from "../components/sections/About";
 
-const AboutUS = () => {
-  return <About />;
+const AboutPage = () => {
+  return <AboutSection />;
 };
 
-export default AboutUS;
+export default AboutPage;

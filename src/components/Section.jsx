@@ -6,7 +6,7 @@ const Title = styled.h2`
 `;
 
 const WhiteSpace = styled.section`
-  padding: 20vh 0;
+  padding: 4rem 0;
 `;
 
 const Section = ({ title, children, ...props }) => {

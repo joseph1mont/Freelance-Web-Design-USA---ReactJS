@@ -1,59 +1,96 @@
 [
-  { "id": "1", "logo": "/logos/customer10.png", "company": "Edessa" },
-  {
-    "id": "2",
-    "logo": "/logos/customer6.png",
-    "company": "Clic Armoires Logo"
-  },
+  { "id": "1", "logo": "/logos/adea_logo.webp", "alt": "ADEA logo" },
   {
     "id": "3",
-    "logo": "/logos/pcu-logo-color.svg",
-    "comapny": "Point Comfort Underwriters"
+    "logo": "/logos/sunset-novelties_logo.webp",
+    "alt": "Sunset Novelties logo"
+  },
+
+  {
+    "id": "15",
+    "logo": "/logos/go-bright-marketing_logo.webp",
+    "alt": "Go Bright Marketing logo"
+  },
+
+  {
+    "id": "5",
+    "logo": "/logos/mcgill_logo.webp",
+    "alt": "Mcgill University logo"
+  },
+
+  {
+    "id": "4",
+    "logo": "/logos/deloitte_logo.webp",
+    "alt": "Deloitte logo"
+  },
+  {
+    "id": "7",
+    "logo": "/logos/sutton_logo.webp",
+    "alt": "Sutton logo"
+  },
+
+  {
+    "id": "2",
+    "logo": "/logos/point-comfort-underwriters_logo.webp",
+    "alt": "Point Comfort Underwriters logo"
   },
   {
     "id": "4",
-    "logo": "/logos/Illuminated-Extractors-Logo-1.png",
-    "comapny": "Illuminated Extractors"
+    "logo": "/logos/illuminated-extractors_Logo.webp",
+    "alt": "Illuminated Extractors logo"
   },
   {
     "id": "5",
-    "logo": "/logos/VB-Thumbnail-B2.png",
-    "comapny": "Vetted Better"
+    "logo": "/logos/vetted-better_logo.webp",
+    "alt": "Vetted Better logo"
   },
-  { "id": "6", "logo": "/logos/customer2.png", "company": "Kebecweb" },
+  { "id": "4", "logo": "/logos/kebecweb_logo.webp", "alt": "Kebecweb logo" },
+
+  { "id": "1", "logo": "/logos/edessa-laval_logo.webp", "alt": "Edessa logo" },
   {
-    "id": "7",
-    "logo": "/logos/customer3.png",
-    "company": "Sutton-Ricardo-Mederos"
+    "id": "2",
+    "logo": "/logos/clic-armoires_logo.webp",
+    "alt": "Clic Armoires logo"
   },
-  { "id": "8", "logo": "/logos/customer4.png", "company": "Fiamma Canada" },
-  { "id": "9", "logo": "/logos/customer5.png", "company": "Empire Pixel" },
-  { "id": "10", "logo": "/logos/customer7.png", "company": "Vasken Habib" },
+
   {
-    "id": "11",
-    "logo": "/logos/customer8.png",
-    "company": "Forum Canadian Lebanese"
+    "id": "8",
+    "logo": "/logos/fiamma-canada_logo.webp",
+    "alt": "Fiamma Canada logo"
   },
   {
-    "id": "12",
-    "logo": "/logos/customer9.png",
-    "company": "Certified Love Dolls"
+    "id": "9",
+    "logo": "/logos/empire-pixel_logo.webp",
+    "alt": "Empire Pixel logo"
   },
-  { "id": "13", "logo": "/logos/customer13.png", "company": "Learners Corner" },
   {
     "id": "14",
-    "logo": "/logos/LOGO_Bollard-Canada.png",
-    "company": "Bollard Canada"
-  },
-  {
-    "id": "15",
-    "logo": "/logos/logo-go-bright-marketing_alt.png",
-    "company": "Go Bright Marketing"
+    "logo": "/logos/bollard-canada_logo.webp",
+    "alt": "Bollard Canada logo"
   },
   {
     "id": "16",
-    "logo": "/logos/wow-express-trinity_logo.png",
-    "company": "Wow Express Trinity"
+    "logo": "/logos/wow-express-trinity_logo.webp",
+    "alt": "Wow Express Trinity logo"
   },
-  { "id": "17", "logo": "/logos/ADEA-logo.png", "company": "ADEA" }
+  {
+    "id": "10",
+    "logo": "/logos/vasken-habib_logo.webp",
+    "alt": "Vasken Habib logo"
+  },
+  {
+    "id": "11",
+    "logo": "/logos/forum-canadian-lebanese_logo.webp",
+    "alt": "Forum Canadian Lebanese logo"
+  },
+  {
+    "id": "12",
+    "logo": "/logos/certified-love-dolls_logo.webp",
+    "alt": "Certified Love Dolls logo"
+  },
+  {
+    "id": "13",
+    "logo": "/logos/learners-corner_logo.webp",
+    "alt": "Learners Corner logo"
+  }
 ]

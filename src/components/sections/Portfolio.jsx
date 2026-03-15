@@ -9,6 +9,7 @@ const Link = styled.a`
   margin: 1rem 2rem 5rem 2rem;
   font-size: 12px;
   text-align: center;
+  color: white;
 `;
 
 export default function Portfolio() {
@@ -23,9 +24,6 @@ export default function Portfolio() {
         </Link>
         <Link href="https://github.com/joseph1mont" target="_blank">
           GITHUB
-        </Link>
-        <Link href="https://github.com/joseph1mont/fwdUSA" target="_blank">
-          SOURCE
         </Link>
       </LinksWrapper>
     </>

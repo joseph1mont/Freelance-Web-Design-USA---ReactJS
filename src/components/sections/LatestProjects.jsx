@@ -1,26 +1,27 @@
 import { styled } from "styled-components";
 import projectsList from "../data/latestProjects.json";
-
 import Section from "../Section";
 import Container from "../Container";
-
 import gifImage from "/images/vin-searching.gif";
+
+const homeProjects = projectsList.filter((p) => p.showOnHome === true);
+
+const CenteredContainer = styled(Container)`
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+`;
 
 const ProjectWrapper = styled.div`
   display: flex;
   color: #121212;
-  margin: 0 0 15rem 0;
+  margin: auto;
+  margin-bottom: 15rem;
+  max-width: 900px;
 
   @media screen and (max-width: 768px) {
     display: block;
   }
-`;
-
-const SubHeading2 = styled.h2`
-  text-align: center;
-  // color: #121212;
-  font-size: 0.8rem;
-  margin-bottom: 3rem;
 `;
 
 const Heading3 = styled.h3`
@@ -31,26 +32,32 @@ const Heading3 = styled.h3`
 `;
 
 const OtherUrls = styled.a`
-  color: #33333366;
-  text-decoration: underline;
   display: block;
-  padding: 1rem 0 1rem 0;
+  padding: 1rem 0;
 `;
 
 const ScreenShotWrapper = styled.div`
   flex: 5;
+  position: relative;
 
   img {
     width: 100%;
     height: auto;
     display: block;
   }
+
+  .overlay-img {
+    position: absolute;
+    width: 100px;
+  }
 `;
+
 const ProjectDecriptionWrapper = styled.div`
   margin-top: 1rem;
   padding: 0 2rem;
   flex: 5;
 `;
+
 const ToolsWapper = styled.div`
   margin: 1rem 0;
 
@@ -59,7 +66,7 @@ const ToolsWapper = styled.div`
   }
 `;
 
-const UnoderedList = styled.ul`
+const UnorderedList = styled.ul`
   margin-left: 2em;
 `;
 
@@ -74,84 +81,81 @@ const Button = styled.button`
   text-transform: uppercase;
 `;
 
-const MyProjects = () => {
+const renderProjects = (projects) =>
+  projects.map((item) => (
+    <ProjectWrapper
+      key={item.id}
+      style={item.id % 2 ? { flexDirection: "row-reverse" } : {}}
+    >
+      <ScreenShotWrapper>
+        <img
+          src={item.animation ? gifImage : item.image}
+          alt={item.company}
+          loading="lazy"
+        />
+
+        {item.moreImages?.map((i) => (
+          <img
+            key={i.url}
+            src={i.url}
+            className="overlay-img"
+            alt=""
+            loading="lazy"
+            style={{ top: i.top, left: i.left }}
+          />
+        ))}
+      </ScreenShotWrapper>
+
+      <ProjectDecriptionWrapper>
+        <Heading3>{item.company}</Heading3>
+
+        <p>{item.description}</p>
+
+        {item.otherUrl?.length > 0 && (
+          <OtherUrls
+            href={item.otherUrl[0].link}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {item.otherUrl[0].name}
+          </OtherUrls>
+        )}
+
+        <ToolsWapper>
+          <Heading3>Technology Stack:</Heading3>
+
+          <UnorderedList>
+            {item.tools?.map((toolItem) => (
+              <li key={toolItem}>{toolItem}</li>
+            ))}
+          </UnorderedList>
+        </ToolsWapper>
+
+        <a
+          href={item.url}
+          target="_blank"
+          rel={
+            item.followLink
+              ? "noopener noreferrer"
+              : "nofollow noopener noreferrer"
+          }
+        >
+          <Button>View Project</Button>
+        </a>
+      </ProjectDecriptionWrapper>
+    </ProjectWrapper>
+  ));
+
+const LatestProjects = () => {
   return (
-    <>
-      <Section
-        id="projects"
-        style={{ backgroundColor: "#ffffff", color: "#121212" }}
-        title="Latest Projects"
-      >
-        <SubHeading2>(No Pre-built code)</SubHeading2>
-        <Container>
-          {projectsList.map((item) => (
-            <ProjectWrapper
-              key={item.id}
-              style={item.id % 2 ? { flexDirection: "row-reverse" } : {}}
-            >
-              <ScreenShotWrapper style={{ position: "relative" }}>
-                <img
-                  src={item.animation ? gifImage : item.image}
-                  alt={item.company}
-                />
-                {item.moreImages
-                  ? item.moreImages.map((i) => (
-                      <img
-                        key={i.url}
-                        src={i.url}
-                        style={{
-                          position: "absolute",
-                          width: "100px",
-                          top: i.top,
-                          left: i.left,
-                        }}
-                      />
-                    ))
-                  : ""}
-              </ScreenShotWrapper>
-              <ProjectDecriptionWrapper>
-                <Heading3>{item.company}</Heading3>
-                <p>{item.Description}</p>
-                <OtherUrls
-                  href={
-                    item.otherUrl && item.otherUrl.length > 0
-                      ? item.otherUrl[0].link
-                      : "#"
-                  }
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {item.otherUrl && item.otherUrl.length > 0
-                    ? item.otherUrl[0].name
-                    : ""}
-                </OtherUrls>
-
-                <ToolsWapper>
-                  <Heading3>Technology Stack:</Heading3>
-                  <span>
-                    <UnoderedList>
-                      {item.Tools.map((toolItem) => (
-                        <li key={toolItem}>{toolItem}</li>
-                      ))}
-                    </UnoderedList>
-                  </span>
-                </ToolsWapper>
-
-                <a
-                  href={item.url}
-                  target="_blank"
-                  rel="nofollow noopener noreferrer"
-                >
-                  <Button>View Project</Button>
-                </a>
-              </ProjectDecriptionWrapper>
-              {/* <HR /> */}
-            </ProjectWrapper>
-          ))}
-        </Container>
-      </Section>
-    </>
+    <Section
+      id="projects"
+      style={{ backgroundColor: "#ffffff", color: "#121212" }}
+      title="Latest Projects"
+    >
+      <CenteredContainer>{renderProjects(homeProjects)}</CenteredContainer>
+    </Section>
   );
 };
 
-export default MyProjects;
+export default LatestProjects;

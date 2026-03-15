@@ -1,11 +1,5 @@
 import { styled } from "styled-components";
-import {
-  FaApple,
-  FaAndroid,
-  FaReact,
-  FaWordpress,
-  FaExpo,
-} from "react-icons/fa";
+import { FaApple, FaAndroid, FaReact, FaWordpress } from "react-icons/fa";
 
 const ScreenshotsSection = styled.div`
   display: flex;
@@ -125,12 +119,12 @@ const Screenshots = () => (
     <div className="images-container">
       <img
         className="backend-image"
-        src="/images/loyaltyBackend.jpg"
+        src="/images/loyaltyBackend.webp"
         alt="Loyalty App Screenshot"
       />
       <img
         className="mobile-image"
-        src="/images/loyaltyApp.jpg"
+        src="/images/loyaltyApp.webp"
         alt="WordPress Backend Screenshot"
       />
     </div>
@@ -138,7 +132,7 @@ const Screenshots = () => (
       <a href="https://reactjs.org/" target="_blank" rel="noopener noreferrer">
         <FaReact className="react-icon" title="React" />
       </a>
-      <FaExpo className="expo-icon" title="Expo" />
+      {/* <FaExpo className="expo-icon" title="Expo" /> */}
       <a
         href="https://www.apple.com/app-store/"
         target="_blank"
@@ -170,12 +164,12 @@ const Screenshots = () => (
     <div className="images-container">
       <img
         className="backend-image"
-        src="/images/firebase-screenshot.jpg"
+        src="/images/firebase-screenshot.webp"
         alt="Firebase Screenshot"
       />
       <img
         className="mobile-image"
-        src="/images/mobile-app-screenshot.png"
+        src="/images/mobile-app-screenshot.webp"
         alt="Mobile App Screenshot"
       />
 
@@ -188,7 +182,8 @@ const Screenshots = () => (
         >
           <FaReact className="react-icon" title="React" />
         </a>
-        <FaExpo className="expo-icon" title="Expo" />
+        {/* <FaExpo className="expo-icon" title="Expo" /> */}
+
         <a
           href="https://www.apple.com/app-store/"
           target="_blank"

@@ -4,7 +4,7 @@ import { styled } from "styled-components";
 import Container from "../Container";
 import TypewriterMessage from "./TypewriterMessage";
 
-import myFace from "/images/joseph-photo.png";
+import myFace from "/images/joseph-photo.webp";
 
 const HeroWrapper = styled.div`
   position: relative;
@@ -88,7 +88,9 @@ const Hero = () => {
           </div>
           <p>Hi, my name is</p>
           <h2>Joseph Thomas</h2>
-          <Heading1> Freelance Web Developer in Jacksonville FL.</Heading1>
+          <Heading1>
+            Freelance Web Developer | WordPress, React & Shopify Development
+          </Heading1>
           <TypewriterMessage />
           <Button
             style={buttonFilled}

@@ -53,9 +53,6 @@ export default function WorkedWith() {
               delay: 1500,
               disableOnInteraction: false,
             }}
-            // pagination={{
-            //   clickable: true,
-            // }}
             navigation={true}
             modules={[Autoplay, Navigation]}
             className="mySwiper"
@@ -65,7 +62,7 @@ export default function WorkedWith() {
                 <CompanyLogo
                   className="workWithLogo"
                   src={item.logo}
-                  alt={item.company}
+                  alt={item.alt}
                 />
               </SwiperSlide>
             ))}

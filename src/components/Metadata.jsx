@@ -22,7 +22,7 @@ const Metadata = () => {
     },
     email: "info@freelancewebdesignusa.com",
     telephone: "904-962-5999",
-    image: "https://freelancewebdesignusa.com/images/joseph-face.jpg",
+    image: "https://freelancewebdesignusa.com/images/joseph-face.webp",
     worksFor: {
       "@type": "Organization",
       name: "Freelance Web Design USA LLC",

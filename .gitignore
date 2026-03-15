@@ -1,7 +1,6 @@
 src/components/sections/ContactForm.jsx
 
 # pages
-src/pages/Blogs.jsx
 src/pages/Clients.jsx
 src/components/sections/ClientsCa.jsx
 src/pages/Blogs.jsx

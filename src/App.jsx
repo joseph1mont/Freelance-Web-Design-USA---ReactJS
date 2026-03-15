@@ -1,89 +1,93 @@
-// import { Normalize } from "styled-normalize";
-// import "./App.css";
+import { lazy, Suspense } from "react";
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
-import NavBar from "./components/sections/NavBar";
+import NavBar from "./components/layout/NavBar";
 import Container from "./components/Container";
 import styled from "styled-components";
 
-// Pages
-import Introduction from "./pages/Introduction";
+import Home from "./pages/Home";
 import Skills from "./pages/Skills";
 import Contact from "./pages/Contact";
 import About from "./pages/About";
+import Portfolio from "./pages/Portfolio";
 import PageNotFound from "./pages/PageNotFound";
 
-// import Clients from "./pages/Clients";
-// import ClientsCa from "./components/sections/ClientsCa";
+const WordPressDeveloper = lazy(() => import("./pages/WordPressDeveloper"));
+const WebsiteDesigner = lazy(() => import("./pages/WebsiteDesigner"));
+const FixWebsite = lazy(() => import("./pages/FixWebsite"));
+const SeoHelp = lazy(() => import("./pages/SeoHelp"));
+const JacksonvilleWebDeveloper = lazy(
+  () => import("./pages/JacksonvilleDeveloper"),
+);
 
-// import Blogs from "./pages/Blogs";
+import GlobalStyle from "./GlobalStyle";
 
 const FooterContainer = styled.footer`
-  background-color: #333;
+  background: #333;
   color: #fff;
-  padding: 20px;
+  padding: 40px 20px;
   text-align: center;
+  line-height: 1.6;
+
+  a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: underline;
+  }
 `;
 
 function App() {
-  return (
-    <Router>
-      <div className="App">
-        <header className="App-header">
-          <Container>
-            <NavBar />
-          </Container>
-        </header>
-        <Routes>
-          <Route path="/" element={<Introduction />} />
-          <Route path="skills" element={<Skills />} />
-          <Route path="contact" element={<Contact />} />
-          <Route path="about" element={<About />} />
-          {/* Begin - To use later */}
-          {/* Redirect Route: /admin to the homepage, used for redirect if the user loggedin, or display page only for users or redirect or <PageNotFound />*/}
-          {/* <Route path="admin" element={<Navigate to="/" />} />
-          <Route path="blogs/:category/:id" element={<Blogs />} />
-          <Route path="clients" element={<Clients />}>
-            <Route path="ca" element={<ClientsCa />} />
-          </Route> */}
-          {/* End - To use later */}
-          <Route path="*" element={<PageNotFound />} />
-        </Routes>
+  const year = new Date().getFullYear();
 
-        <FooterContainer>
-          <p>&copy; 2024 Freelance Web Design USA. All rights reserved.</p>
-        </FooterContainer>
-      </div>
-    </Router>
+  return (
+    <>
+      <GlobalStyle />
+      <Router>
+        <div className="App">
+          <header>
+            <Container>
+              <NavBar />
+            </Container>
+          </header>
+          <main>
+            <Suspense fallback={<div>Loading...</div>}>
+              <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/skills" element={<Skills />} />
+                <Route path="/contact" element={<Contact />} />
+                <Route path="/about" element={<About />} />
+
+                {/* SEO Service Pages */}
+                <Route
+                  path="/wordpress-developer"
+                  element={<WordPressDeveloper />}
+                />
+                <Route path="/website-designer" element={<WebsiteDesigner />} />
+                <Route path="/fix-website" element={<FixWebsite />} />
+                <Route path="/seo-help" element={<SeoHelp />} />
+                <Route
+                  path="/jacksonville-web-developer"
+                  element={<JacksonvilleWebDeveloper />}
+                />
+                <Route path="/portfolio" element={<Portfolio />} />
+
+                <Route path="*" element={<PageNotFound />} />
+              </Routes>
+            </Suspense>
+          </main>
+
+          <FooterContainer>
+            <Container>
+              <p>
+                © {year} Freelance Web Design USA – Professional freelance web
+                developer specializing in website design, WordPress development,
+                React applications, and SEO-optimized websites for businesses.
+              </p>
+            </Container>
+          </FooterContainer>
+        </div>
+      </Router>
+    </>
   );
 }
-
-// WordPress Developer
-
-// This is a unique role, we are looking for an individual who would consider themselves an
-
-// expert in all things Wordpress, Our primary CMS is Wordpress, hosted via WPVIP as a
-
-// multisite instance. We develop using Gutenberg blocks and are constantly launching new
-
-// brands using the framework. We would like to add a team member to help us focus on brand
-
-// launches and optimizations of existing brands.
-
-// Accountabilities
-
-// WordPress theme development for branch launches
-// Using Gutenberg Blocks for the development of new brands and existing optimizations
-// Ensuring code quality and best practices
-// Optimization of existing brands
-
-// Qualifications
-
-// Expert knowledge of modern WordPress
-// Experience working with ACF
-// Experience in the cloud, we use both AWS and GCP
-// Experience with Git
-// Experience with React
-// Experience working remotely
-// Able to work EST Timezone
 
 export default App;
